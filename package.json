@@ -1,0 +1,21 @@
+{
+  "name": "llmselfie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-click macOS setup wizard for self-hosting abliterated GGUF models with LM Studio Bionic, llama.cpp, and OctopAI",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm --workspace server run dev & npm --workspace web run dev & wait",
+    "build": "npm --workspace web run build && npm --workspace server run build",
+    "start": "npm --workspace server run start",
+    "test": "npm --workspace server run test && npm --workspace web run test",
+    "typecheck": "npm --workspace server run typecheck && npm --workspace web run typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "Apache-2.0"
+}
